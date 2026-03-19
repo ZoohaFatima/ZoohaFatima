@@ -1,6 +1,6 @@
 # Hi 👋, I'm Zuha Fatima
 
-🎓 ECE Student | Embedded Systems | IoT | Brain-Computer Interface Developer  
+🎓 ECE Student | Embedded Systems | IoT | AI & Machine Learning  
 
 ---
 
