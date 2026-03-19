@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi 👋, I'm Zuha Fatima
 
-<!--
-**ZoohaFatima/ZoohaFatima** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 ECE Student | Embedded Systems | IoT | Brain-Computer Interface Developer  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 About Me
+- 🔬 Building Brain-Controlled Wheelchair using EEG signals  
+- ⚙️ Working with ESP32, Arduino, Sensors  
+- 📡 Interested in Embedded Systems & Signal Processing  
+- 🚀 Exploring real-time systems and embedded AI  
+
+---
+
+## 🛠️ Tech Stack
+- 💻 Languages: C, Embedded C, Python (Basics)  
+- 🔌 Hardware: ESP32, STM32, Arduino  
+- 📡 Protocols: I2C, SPI, UART  
+- ⚙️ Tools: MATLAB, Proteus, KiCad  
+
+---
+
+## 📌 Featured Projects
+- 🧠 Brain-Controlled Wheelchair (EEG + ESP32)  
+- 🚗 Brain-Controlled Robot  
+- 🩺 Parkinson Disease Prediction (ML)  
+- 📡 IoT Wireless Communication Systems  
+
+---
+
+## 📊 GitHub Stats
+![Zuha's GitHub stats](https://github-readme-stats.vercel.app/api?username=ZoohaFatima&show_icons=true)
+
+---
+
+## 📫 Connect with Me
+- LinkedIn: https://www.linkedin.com/in/zuha-fatima
