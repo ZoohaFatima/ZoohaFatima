@@ -35,4 +35,4 @@ Embedded Systems | IoT | AI & Machine Learning
 
 ## 📫 Connect with Me
 - LinkedIn: https://www.linkedin.com/in/zuha-fatima
-- Instagram : 
+- Instagram : https://www.instagram.com/zoo_hahaha?igsh=d2JwMzd0NzZ3bDhy
